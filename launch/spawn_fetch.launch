@@ -15,7 +15,4 @@
         <arg name="pitch" default="$(arg pitch)"/>
         <arg name="yaw" value="$(arg yaw)" />
     </include>
-    <include file="$(find fetch_gazebo)/launch/fetch_planning_execution.launch">
-        <arg name="load_robot_description" value="false"/>
-    </include>
 </launch>
