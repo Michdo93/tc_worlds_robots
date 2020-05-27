@@ -5,6 +5,10 @@
     <arg name="x" default="0.0"/>
     <arg name="y" default="0.0"/>
     <arg name="z" default="0.3"/>
+    <arg name="roll" default="0.0"/>
+    <arg name="pitch" default="0.0"/>
+    <arg name="yaw" default="0.0"/>
+
     <arg name="use_ground_truth_for_tf" default="true"/>
     <arg name="use_ground_truth_for_control" default="true"/>
     <arg name="use_pose_estimation" if="$(arg use_ground_truth_for_control)" default="false"/>
@@ -20,5 +24,13 @@
         <arg name="use_ground_truth_for_control" value="$(arg use_ground_truth_for_control)"/>
         <arg name="use_pose_estimation" value="$(arg use_pose_estimation)"/>
     </include>
+
+    <!-- We start the launching service -->
+    <node pkg="course_web_dev_ros"
+          type="hector_services_copy.py"
+          name="hector_services"
+           output="screen">
+    </node>
+
 </launch>
 
