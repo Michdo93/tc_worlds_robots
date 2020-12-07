@@ -3,7 +3,7 @@
     <arg name="laser_enabled" default="true"/>
     <arg name="ur5_enabled" default="false"/>
     <arg name="kinect_enabled" default="false"/>
-    <param name="robot_description" command="$(find xacro)/xacro.py $(find husky_gazebo)/urdf/description.gazebo.xacro
+    <param name="robot_description" command="$(find xacro)/xacro $(find husky_gazebo)/urdf/description.gazebo.xacro
     laser_enabled:=$(arg laser_enabled)
     ur5_enabled:=$(arg ur5_enabled)
     kinect_enabled:=$(arg kinect_enabled)
